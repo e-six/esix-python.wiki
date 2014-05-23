@@ -33,3 +33,7 @@ A complete list of included modules and their related functions and classes.
 * [[Pool]]
 * [[User]]
 * [[Takedown]]
+* [[File]]
+* [[Config]]
+* [[Errors]]
+* [[API]]

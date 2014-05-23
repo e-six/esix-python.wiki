@@ -111,5 +111,5 @@ Assuming a `Post` object assigned to variable **p**.
 `p.preview_height` - Height of the thumbnail.  
 `p.favorited_users` - A generator of `User` objects for users who have favorited the post.  
 `p.tag_history` - A generator of `dict`s, each being a change to the post's tags.  
-`p.flag_history` - A generator of `dict`s, each being a flag applied to the post.
+`p.flag_history` - A generator of `dict`s, each being a flag applied to the post.  
 `p.comments` - A generator of `Comment` objects associated with the post.

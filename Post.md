@@ -71,7 +71,7 @@ Creates an instance of a post.
 
 ```
 #!python
-esix.post.Post().vote_post(vote)
+p.vote_post(vote)
 ```
 Upvote or downvote the post.  
 `vote` (int) - Must be 1 for an upvote or -1 for a downvote.  
@@ -80,35 +80,36 @@ Returns `True` if the vote was successful, `False` otherwise.
 
 
 ### Properties ###
-`esix.post.Post().id` - The ID number of the post.  
-`esix.post.Post().author` - The username of the uploader.  
-`esix.post.Post().creator_id` - The user ID of the uploader.  
-`esix.post.Post().created_at` - When the post was created.  
-`esix.post.Post().status` - The status of the post: active, flagged, pending, deleted.  
-`esix.post.Post().source` - The post's first listed source.  
-`esix.post.Post().sources` - A list of the post's sources.  
-`esix.post.Post().tags` - A list of the post's tags.  
-`esix.post.Post().description` - The post's description, defined by the uploader.  
-`esix.post.Post().score` - The post's numerical score (upvotes - downvotes).  
-`esix.post.Post().rating` - The post's rating: e, q, s.  
-`esix.post.Post().parent_id` - The post's parent's ID, if it has one.  
-`esix.post.Post().has_children` - Boolean value of whether or not the post has any listed child posts.  
-`esix.post.Post().children` - A list of IDs of the post's child posts.  
-`esix.post.Post().has_notes` - Boolean value of whether or not the post has any notes.  
-`esix.post.Post().has_comments` - Boolean value of whether or not the post has any comments.  
-`esix.post.Post().md5` - The md5 checksum for the post's image.  
-`esix.post.Post().file_url` - Direct URL to the image/flash file.  
-`esix.post.Post().file_ext` - The extension of the uploaded file.  
-`esix.post.Post().file_size` - The size of the file, in byes.  
-`esix.post.Post().width` - The width of an image file.  
-`esix.post.Post().height` - The height of an image file.  
-`esix.post.Post().sample_url` - Direct URL to a scaled-down sample image.  
-`esix.post.Post().sample_width` - Width of the scaled-down image.  
-`esix.post.Post().sample_height` - Height of the scaled-down image.  
-`esix.post.Post().preview_url` - Direct URL to the post's preview thumbnail.  
-`esix.post.Post().preview_width` - Width of the thumbnail.  
-`esix.post.Post().preview_height` - Height of the thumbnail.  
-`esix.post.Post().favorited_users` - A generator of `User` objects for users who have favorited the post.  
-`esix.post.Post().tag_history` - A generator of `dict`s, each being a change to the post's tags.  
-`esix.post.Post().flag_history` - A generator of `dict`s, each being a flag applied to the post.
-`esix.post.Post().comments` - A generator of `Comment` objects associated with the post.
+Assuming a `Post` object assigned to variable **p**.  
+`p.id` - The ID number of the post.  
+`p.author` - The username of the uploader.  
+`p.creator_id` - The user ID of the uploader.  
+`p.created_at` - When the post was created.  
+`p.status` - The status of the post: active, flagged, pending, deleted.  
+`p.source` - The post's first listed source.  
+`p.sources` - A list of the post's sources.  
+`p.tags` - A list of the post's tags.  
+`p.description` - The post's description, defined by the uploader.  
+`p.score` - The post's numerical score (upvotes - downvotes).  
+`p.rating` - The post's rating: e, q, s.  
+`p.parent_id` - The post's parent's ID, if it has one.  
+`p.has_children` - Boolean value of whether or not the post has any listed child posts.  
+`p.children` - A list of IDs of the post's child posts.  
+`p.has_notes` - Boolean value of whether or not the post has any notes.  
+`p.has_comments` - Boolean value of whether or not the post has any comments.  
+`p.md5` - The md5 checksum for the post's image.  
+`p.file_url` - Direct URL to the image/flash file.  
+`p.file_ext` - The extension of the uploaded file.  
+`p.file_size` - The size of the file, in byes.  
+`p.width` - The width of an image file.  
+`p.height` - The height of an image file.  
+`p.sample_url` - Direct URL to a scaled-down sample image.  
+`p.sample_width` - Width of the scaled-down image.  
+`p.sample_height` - Height of the scaled-down image.  
+`p.preview_url` - Direct URL to the post's preview thumbnail.  
+`p.preview_width` - Width of the thumbnail.  
+`p.preview_height` - Height of the thumbnail.  
+`p.favorited_users` - A generator of `User` objects for users who have favorited the post.  
+`p.tag_history` - A generator of `dict`s, each being a change to the post's tags.  
+`p.flag_history` - A generator of `dict`s, each being a flag applied to the post.
+`p.comments` - A generator of `Comment` objects associated with the post.

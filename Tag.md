@@ -8,7 +8,7 @@ The tag module contains a class and functions related to site tags.
 #!python
 esix.tag.all_tags(page=1, limit=2)
 ```
-Fetch all site tags.
+Fetch all site tags.  
 `page` (int) - The page to begin on, assuming 50 tags per page.  
 `limit` (int) - The maximum number of pages to search.  
 Returns a generator of `Tag` objects.  

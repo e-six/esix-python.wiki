@@ -6,7 +6,7 @@ The comment module contains a class and functions related to site comments.
 ## Functions ##
 ```
 #!python
-esix.comment.recent_comments()
+esix.comment.recent()
 ```
 Fetch the 25 most recent comments made site-wide.  
 Returns a generator of `Comment` objects.

@@ -3,7 +3,7 @@ Everything in this library centers around the six main modules, `post`, `tag`, `
 ```
 #!python
 import esix
-for p in esix.post.recent_posts(limit=10):
+for p in esix.post.recent(limit=10):
     print('#' + str(p.id) + ' by ' + p.author)
 ```
 

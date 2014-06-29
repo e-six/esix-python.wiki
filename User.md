@@ -25,7 +25,7 @@ Returns a generator of `User` objects for matching users.
 
 ----
 
-## Pool class ##
+## User class ##
 ```
 #!python
 esix.user.User(user_id=None, user_data=None)

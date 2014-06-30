@@ -35,6 +35,13 @@ Creates an instance of a user object.
 `user_data` (dict) - If provided, will generate a `User` object using existing data, the values of the dictionary are simply passed into the object.  
 **Note:** If both parameters are provided, the database will first poll the site and fetch user information, then any extra data passed will overwrite server-fetched data. For example, `esix.user.User(1234,{'id':4321})` will result in an object containing all of the data for user #1234, but an `id` of 4321.  
 
+```
+#!python
+u.dump_data()
+```
+Dump all locally-stored user data as a `dict`. This does not include tag history or flag history.
+
+
 ### Properties ###
 Assuming a `User` object assigned to variable **u**.  
 `u.id` - The user's ID number.  

@@ -26,6 +26,13 @@ Creates an instance of a tag.
 `tag_data` (dict) - If provided, will generate a `Tag` object using existing data, the values of the dictionary are simply passed into the object.  
 **Note:** If both parameters are provided, the database will first poll the site and fetch tag information, then any extra data passed will overwrite server-fetched data. For example, `esix.tag.Tag(1234,{'id':4321})` will result in an object containing all of the data for tag #1234, but an `id` of 4321.
 
+```
+#!python
+t.dump_data()
+```
+Dump all locally-stored tag data as a `dict`. This does not include the result of type_str or related tags.
+
+
 ### Properties ###
 Assuming a `Tag` object assigned to variable **t**.  
 `t.id` - The tag's ID number.  

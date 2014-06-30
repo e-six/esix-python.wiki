@@ -78,6 +78,12 @@ Upvote or downvote the post.
 Returns `True` if the vote was successful, `False` otherwise.  
 **Note:** This function is not yet fully implemented and will not run as of now.
 
+```
+#!python
+p.dump_data()
+```
+Dump all locally-stored post data as a `dict`. This does not include favorited users, tag history, flag history or comments.
+
 
 ### Properties ###
 Assuming a `Post` object assigned to variable **p**.  

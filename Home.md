@@ -34,7 +34,6 @@ A complete list of included modules and their related functions and classes.
 * [[User]]
 * [[Takedown]]
 * [[Forum]]
-* [[File]]
 * [[Config]]
 * [[Errors]]
 * [[API]]

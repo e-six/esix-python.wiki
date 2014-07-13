@@ -12,7 +12,6 @@ Fetch all site tags.
 `page` (int) - The page to begin on, assuming 50 tags per page.  
 `limit` (int) - The maximum number of pages to search.  
 Returns a generator of `Tag` objects.  
-**Note:** This function currently does not work as the `page` parameter is not correctly interpreted by e621's API.
 
 ----
 

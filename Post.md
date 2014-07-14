@@ -29,7 +29,7 @@ esix.post.popular_by_day(year=None, month=None, day=None)
 ```
 Get the highest-rated posts for a single day.  
 `year` (int) - The year of the date to search.  
-`month` (int) - The month of the date to search.
+`month` (int) - The month of the date to search.  
 `day` (int) - The day to search.  
 Returns a generator of `Post` objects.  
 **Note:** If you do not specify all three parameters, the function will default to returning popular posts for today.
@@ -39,9 +39,9 @@ Returns a generator of `Post` objects.
 #!python
 esix.post.popular_by_week(year=None, month=None, day=None)
 ```
-Get the highest-rated posts over a one-week period.
+Get the highest-rated posts over a one-week period.  
 `year` (int) - The year of the week to search.  
-`month` (int) - The month of the week to search.
+`month` (int) - The month of the week to search.  
 `day` (int) - The day of the start of the week.  
 Returns a generator of `Post` objects.  
 **Note:** If you do not specify all three parameters, the function will default to returning popular posts for this week.

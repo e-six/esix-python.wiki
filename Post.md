@@ -51,7 +51,7 @@ Returns a generator of `Post` objects.
 #!python
 esix.post.popular_by_month(year=None, month=None)
 ```
-Get the highest-rated posts over a one-month period.
+Get the highest-rated posts over a one-month period.  
 `year` (int) - The year to search.  
 `month` (int) - The month to search.  
 Returns a generator of `Post` objects.  

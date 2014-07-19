@@ -13,6 +13,13 @@ Creates an instance of a takedown object.
 `takedown_data` (dict) - If provided, will generate a `Takedown` object using existing data, the values of the dictionary are simply passed into the object.  
 **Note:** If both parameters are provided, the database will first poll the site and fetch user information, then any extra data passed will overwrite server-fetched data. For example, `esix.takedown.Takedown(1234,{'id':4321})` will result in an object containing all of the data for takedown #1234, but an `id` of 4321.  
 
+```
+#!python
+td.dump_data()
+```
+Dump all locally-stored takedown data as a `dict`.
+
+
 ### Properties ###
 Assuming a `Takedown` object assigned to variable **td**.  
 `td.id` - The takedowns's ID number.  

@@ -6,7 +6,7 @@ The post module contains a class and functions related to site posts.
 ## Functions ##
 ```
 #!python
-esix.post.recent_posts(limit=75)
+esix.post.recent(limit=75)
 ```
 Fetch the most recent posts made on the site.  
 `limit` (int) - specifies the maximum number of posts to fetch, up to a hard limit of 100. Default is 75.  
@@ -77,6 +77,12 @@ Upvote or downvote the post.
 `vote` (int) - Must be 1 for an upvote or -1 for a downvote.  
 Returns `True` if the vote was successful, `False` otherwise.  
 **Note:** This function is not yet fully implemented and will not run as of now.
+
+```
+#!python
+p.dump_data()
+```
+Dump all locally-stored post data as a `dict`. This does not include favorited users, tag history, flag history or comments.
 
 
 ### Properties ###

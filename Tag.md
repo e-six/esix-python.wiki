@@ -12,7 +12,6 @@ Fetch all site tags.
 `page` (int) - The page to begin on, assuming 50 tags per page.  
 `limit` (int) - The maximum number of pages to search.  
 Returns a generator of `Tag` objects.  
-**Note:** This function currently does not work as the `page` parameter is not correctly interpreted by e621's API.
 
 ----
 
@@ -25,6 +24,13 @@ Creates an instance of a tag.
 `tag_id` (int) - The ID number for a tag. If provided, the library will query the site for the tag and automatically populate the object's fields with the correct data.  
 `tag_data` (dict) - If provided, will generate a `Tag` object using existing data, the values of the dictionary are simply passed into the object.  
 **Note:** If both parameters are provided, the database will first poll the site and fetch tag information, then any extra data passed will overwrite server-fetched data. For example, `esix.tag.Tag(1234,{'id':4321})` will result in an object containing all of the data for tag #1234, but an `id` of 4321.
+
+```
+#!python
+t.dump_data()
+```
+Dump all locally-stored tag data as a `dict`. This does not include the result of type_str or related tags.
+
 
 ### Properties ###
 Assuming a `Tag` object assigned to variable **t**.  

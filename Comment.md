@@ -30,6 +30,13 @@ c.submit()
 Post this comment's data to the site. Only `post_id` and `body` need to be defined in order to post, and you must first be logged in.  
 **Note:** This function has not yet been tested and currently will throw an exception until further testing has happened.  
 
+```
+#!python
+c.dump_data()
+```
+Dump all locally-stored comment data as a `dict`.
+
+
 ### Properties ###
 Assuming a `Comment` object assigned to variable **c**.  
 `c.id` - The comment's ID number.  

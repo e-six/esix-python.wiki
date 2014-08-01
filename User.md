@@ -50,5 +50,6 @@ Assuming a `User` object assigned to variable **u**.
 `u.created_at` - A formatted string of the user's join date.  
 `u.blacklisted` - A `list` of tag groups that the user has blacklisted.  
 `u.subscriptions` - A `dict` of tag subscriptions for the user.  
+`u.url` - The site URL for the user's profile.  
 `u.tag_history` - A generator of `dict`s for tag changes made by the user.  
 `u.flag_history` - A generator of `dict`s for flags made by the user.

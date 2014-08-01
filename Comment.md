@@ -45,4 +45,5 @@ Assuming a `Comment` object assigned to variable **c**.
 `c.post_id` - The ID number of the post the comment was made on.  
 `c.created_at` - A formatted string of the comment's post time.  
 `c.body` - The comment's full text.  
-`c.score` - The comment's score (upvotes - downvotes).
+`c.score` - The comment's score (upvotes - downvotes).  
+`c.url` - The site URL for the comment.  

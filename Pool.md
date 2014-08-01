@@ -52,4 +52,5 @@ Assuming a `Pool` object assigned to variable **pl**.
 `pl.is_public` - Boolean value for whether or not the pool is marked as public.  
 `pl.is_active` - Boolean value for whether or not the pool is active.  
 `pl.description` - The pool's text description.  
+`pl.url` - The site URL for the pool.  
 `pl.posts` - A generator of `Post` objects containing the pool's posts.

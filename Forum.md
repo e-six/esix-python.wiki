@@ -38,6 +38,7 @@ Assuming a `Post` object assigned to variable **fp**.
 `fp.parent_id` - The ID of the post's parent thread, if any.  
 `fp.title` - The title of the post.  
 `fp.body` - The text body of the post.  
+`fp.url` - The site URL for the post.  
 `fp.parent` - A `Thread` object for the post's parent thread.
 
 ----
@@ -77,6 +78,7 @@ Assuming a `Thread` object assigned to variable **ft**.
 `ft.creator` - The username of the thread's creator.  
 `ft.creator_id` - The user ID of the thread's creator.  
 `ft.title` - The title of the post.  
-`ft.body` - The text body of the post.  
+`ft.body` - The text body of the op post.  
+`ft.url` - The site URL for the thread.  
 `ft.num_replies` - The number of replies made to this thread.  
 `ft.replies` - A generator of `Post` objects for replies to the thread.  

@@ -64,6 +64,12 @@ ft.get_reply(index)
 ```
 Get a reply `Post` object by index, None if it does not exist.
 
+```
+#!python
+ft._load_replies()
+```
+Loads all replies to the thread and stores them in the object. This method is automatically called when the object is created, and should not be called directly.
+
 
 ### Properties ###
 Assuming a `Thread` object assigned to variable **ft**.  

@@ -35,4 +35,5 @@ Assuming a `Takedown` object assigned to variable **td**.
 `td.ip_addr` - The IP address of the request's submitter.  
 `td.hidereason` - Whether or not the submitter chose to publicly hide the reason for the request.  
 `td.delposts` - A list of IDs for posts that were approved for deletion.  
-`td.posts` - A list of IDs for posts that were denied and remain undeleted.
+`td.posts` - A list of IDs for posts that were denied and remain undeleted.  
+`td.url` - The site URL for the takedown.  

@@ -115,6 +115,7 @@ Assuming a `Post` object assigned to variable **p**.
 `p.preview_url` - Direct URL to the post's preview thumbnail.  
 `p.preview_width` - Width of the thumbnail.  
 `p.preview_height` - Height of the thumbnail.  
+`p.url` - The site URL for the post.  
 `p.favorited_users` - A generator of `User` objects for users who have favorited the post.  
 `p.tag_history` - A generator of `dict`s, each being a change to the post's tags.  
 `p.flag_history` - A generator of `dict`s, each being a flag applied to the post.  

@@ -58,6 +58,15 @@ Returns a generator of `Post` objects.
 **Note:** If you do not specify both parameters, the function will default to returning popular posts for this month.
 
 ----
+```
+#!python
+esix.post.from_file(dir, filename)
+```
+Generate a Post object based on locally-stored information for a file. Will search for a ".metadata" subdirectory and find the metadata file matching the requested file's MD5 hash.  
+`dir` (str) - The directory in which the file is stored.  
+`filename` (str) - The name of the file.
+
+----
 
 ## Post class ##
 ```
@@ -92,7 +101,7 @@ Downloads the post to the user's machine.
 `dest` (str) - Where to download the post. Default is the current directory.  
 `name_format` (str) - The format to follow in naming the file. Any data of the Post object can be inserted in braces. Default is "{md5}.{file_ext}".  
 `overwrite` (bool) - Whether or not to overwrite any existing file with the same name.  
-`write_metadata` (bool) - Whether or not to download the post's metadata as well. If `True`, will store the metadata in a subfolder called ".metadata".
+`write_metadata` (bool) - Whether or not to download the post's metadata as well. If `True`, will store the metadata in a subdirectory called ".metadata".
 
 ```
 #!python

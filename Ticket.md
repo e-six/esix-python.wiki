@@ -37,7 +37,7 @@ Assuming a `Ticket` object assigned to variable **tk**.
 `tk.id` - The ticket's ID number.  
 `tl.type` - The ticket's type: [ticket types]  
 `tk.status` -  
-`tk.user` - The ID number of the user who submitted the ticket.
+`tk.user` - The ID number of the user who submitted the ticket.  
 `tk.username` - The username of the user who submitted the ticket.  
 `tk.created_at` -  
 `tk.updated_at` -  

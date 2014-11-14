@@ -84,6 +84,24 @@ p.dump_data()
 ```
 Dump all locally-stored post data as a `dict`. This does not include favorited users, tag history, flag history or comments.
 
+```
+#!python
+p.download(dest, name_format, overwrite, write_metadata)
+```
+Downloads the post to the user's machine.  
+`dest` (str) - Where to download the post. Default is the current directory.  
+`name_format` (str) - The format to follow in naming the file. Any data of the Post object can be inserted in braces. Default is "{md5}.{file_ext}".  
+`overwrite` (bool) - Whether or not to overwrite any existing file with the same name.  
+`write_metadata` (bool) - Whether or not to download the post's metadata as well. If `True`, will store the metadata in a subfolder called ".metadata".
+
+```
+#!python
+p.download_metadata(dest, comments, pretty)
+```
+Download's the post's metadata locally.  
+`dest` (str) - The location to download the metadata to. Will be created if it does not exist.  
+`comments` (bool) - Whether to fetch and include the post's comments in the file. Default False.  
+`pretty` (bool) - Whether or not to "pretty-print" the data to the file (properly indents data, and sorts the keys alphabetically). Default False.
 
 ### Properties ###
 Assuming a `Post` object assigned to variable **p**.  

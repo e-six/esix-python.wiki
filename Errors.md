@@ -10,6 +10,7 @@ A list of all exceptions that may be raised through usage of this library.
 `errors.APIPostError` - Error while posting data to a page.  
 `errors.APILoginError` - An error occured attempting to log in. Either the credentials were incorrect or the server is unreachable.  
 `errors.APIUnauthorizedError` - The apptempted operation requires the user to either be logged in, or have higher permissions.  
+`errors.SiteLoadError` - The server responded with a "The site is under heavy load" error.  
 `errors.PostError` - Error trying to retrieve post information.  
 `errors.PostNotFoundError` - The requested post could not be found.  
 `errors.BadPostError` - A post object is not structured correctly, or data is missing.  
@@ -31,6 +32,9 @@ A list of all exceptions that may be raised through usage of this library.
 `errors.ForumError` - Error trying to retrieve forum post/thread information.  
 `errors.ForumPostNotFoundError` - The requested forum post cannot be found.  
 `errors.BadForumPostError` - A forum post object is not structured correctly, or data is missing.  
+`errors.TicketError` - Error trying to retrieve ticket information.  
+`errors.TicketNotFoundError` - The requested ticket cannot be found.  
+`errors.BadTicketError` - A ticket object is not structured correctly, or data is missing.  
 `errors.FileError` - An error occured during the handling of local files.  
 `errors.FileNotFoundError` - The requested file could not be found.  
 `errors.FileDownloadError` - The requested image could not be downloaded.
